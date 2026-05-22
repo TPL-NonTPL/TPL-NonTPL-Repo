@@ -1,0 +1,27 @@
+Exception Type,Count
+org.json.JSONTokener.syntaxError,192
+isCallingError,146
+generateCallingError,146
+CheckValueError,91
+lastResponseError,60
+SyntheticError,32
+FormError,15
+com.unity3d.services.core.api.Sdk.logError,15
+OnError,12
+retryTypeError,10
+LogError,7
+LoadAdError,6
+VRC.Core.ILoggerReceiver.LogError,3
+omidSessionError,3
+TypeError,2
+LoadingError,2
+clarifyTimeoutError,2
+_hasError,2
+java.lang.NoClassDefFoundError,1
+hasError,1
+get_Error,1
+FirestoreError,1
+CodedError,1
+AppsflyerError,1
+adapterError,1
+Grand Total,753

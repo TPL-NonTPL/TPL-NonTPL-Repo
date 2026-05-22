@@ -1,0 +1,10 @@
+Metric,Value
+Log files,1000
+Raw log lines,69906341
+Parsed logcat lines,69904002
+Parsed level D lines,28551362
+Parsed level E lines,3345602
+Parsed level F lines,1995
+Parsed level I lines,27314031
+Parsed level V lines,653999
+Parsed level W lines,10037013
